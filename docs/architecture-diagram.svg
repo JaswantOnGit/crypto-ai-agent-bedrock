@@ -1,0 +1,86 @@
+<svg viewBox="0 0 1000 620" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#1B2A4A"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="620" fill="#FFFFFF"/>
+
+  <!-- Knowledge Base group -->
+  <rect x="40" y="30" width="920" height="130" rx="10" fill="#EAF3EC" stroke="#2E7D4F" stroke-width="1.5"/>
+  <text x="60" y="55" font-size="15" font-weight="bold" fill="#2E7D4F">Knowledge Base (RAG — static concepts)</text>
+
+  <rect x="60" y="70" width="180" height="70" rx="8" fill="#F5A623" stroke="#B8760F" stroke-width="1.2"/>
+  <text x="150" y="98" font-size="13" font-weight="bold" text-anchor="middle" fill="#1B2A4A">S3 Bucket</text>
+  <text x="150" y="116" font-size="11" text-anchor="middle" fill="#1B2A4A">Crypto documents</text>
+
+  <rect x="280" y="70" width="180" height="70" rx="8" fill="#DCEEDD" stroke="#2E7D4F" stroke-width="1.2"/>
+  <text x="370" y="98" font-size="13" font-weight="bold" text-anchor="middle" fill="#1B2A4A">Titan Embeddings V2</text>
+  <text x="370" y="116" font-size="11" text-anchor="middle" fill="#1B2A4A">Text → vectors</text>
+
+  <rect x="500" y="70" width="180" height="70" rx="8" fill="#E3E9F7" stroke="#1B2A4A" stroke-width="1.2"/>
+  <text x="590" y="98" font-size="13" font-weight="bold" text-anchor="middle" fill="#1B2A4A">OpenSearch Serverless</text>
+  <text x="590" y="116" font-size="11" text-anchor="middle" fill="#1B2A4A">Vector store</text>
+
+  <rect x="720" y="70" width="200" height="70" rx="8" fill="#DCEEDD" stroke="#2E7D4F" stroke-width="1.2"/>
+  <text x="820" y="98" font-size="13" font-weight="bold" text-anchor="middle" fill="#1B2A4A">Bedrock Knowledge Base</text>
+  <text x="820" y="116" font-size="11" text-anchor="middle" fill="#1B2A4A">Retrieves context</text>
+
+  <line x1="240" y1="105" x2="278" y2="105" stroke="#1B2A4A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="460" y1="105" x2="498" y2="105" stroke="#1B2A4A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="680" y1="105" x2="718" y2="105" stroke="#1B2A4A" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Action Group -->
+  <rect x="40" y="200" width="920" height="120" rx="10" fill="#FDF1E3" stroke="#B8760F" stroke-width="1.5"/>
+  <text x="60" y="225" font-size="15" font-weight="bold" fill="#B8760F">Action Group (live price data)</text>
+
+  <rect x="80" y="240" width="220" height="60" rx="8" fill="#F5A623" stroke="#B8760F" stroke-width="1.2"/>
+  <text x="190" y="265" font-size="13" font-weight="bold" text-anchor="middle" fill="#1B2A4A">AWS Lambda</text>
+  <text x="190" y="282" font-size="11" text-anchor="middle" fill="#1B2A4A">getCryptoPrice()</text>
+
+  <rect x="680" y="240" width="220" height="60" rx="8" fill="#F5A623" stroke="#B8760F" stroke-width="1.2"/>
+  <text x="790" y="265" font-size="13" font-weight="bold" text-anchor="middle" fill="#1B2A4A">CoinGecko API</text>
+  <text x="790" y="282" font-size="11" text-anchor="middle" fill="#1B2A4A">Live market prices</text>
+
+  <line x1="300" y1="260" x2="678" y2="260" stroke="#B8760F" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+  <text x="490" y="252" font-size="10" text-anchor="middle" fill="#B8760F">HTTPS GET</text>
+  <line x1="678" y1="278" x2="300" y2="278" stroke="#B8760F" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+  <text x="490" y="294" font-size="10" text-anchor="middle" fill="#B8760F">Price JSON</text>
+
+  <!-- vertical connectors from action group / KB to agent -->
+  <line x1="820" y1="140" x2="620" y2="400" stroke="#2E7D4F" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="190" y1="300" x2="480" y2="400" stroke="#B8760F" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Guardrails -->
+  <ellipse cx="230" cy="420" rx="90" ry="34" fill="#F9DADA" stroke="#B23B3B" stroke-width="1.5"/>
+  <text x="230" y="425" font-size="13" font-weight="bold" text-anchor="middle" fill="#8A2A2A">Guardrails</text>
+  <line x1="320" y1="420" x2="428" y2="420" stroke="#8A2A2A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="374" y="410" font-size="10" text-anchor="middle" fill="#8A2A2A">Retrieve context</text>
+
+  <!-- Agent -->
+  <rect x="430" y="380" width="220" height="90" rx="10" fill="#E3E9F7" stroke="#1B2A4A" stroke-width="1.5"/>
+  <text x="540" y="410" font-size="14" font-weight="bold" text-anchor="middle" fill="#1B2A4A">Crypto AI Agent</text>
+  <text x="540" y="428" font-size="11" text-anchor="middle" fill="#1B2A4A">Amazon Bedrock · Nova Pro</text>
+  <text x="540" y="444" font-size="11" text-anchor="middle" fill="#1B2A4A">US cross-region inference</text>
+
+  <!-- User -->
+  <circle cx="540" cy="560" r="42" fill="#DCEEDD" stroke="#2E7D4F" stroke-width="1.5"/>
+  <text x="540" y="556" font-size="12" font-weight="bold" text-anchor="middle" fill="#1B2A4A">User</text>
+  <text x="540" y="572" font-size="10" text-anchor="middle" fill="#1B2A4A">Trader · Investor</text>
+
+  <line x1="500" y1="518" x2="500" y2="472" stroke="#1B2A4A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="465" y="498" font-size="10" fill="#1B2A4A">Asks question</text>
+  <line x1="580" y1="472" x2="580" y2="518" stroke="#1B2A4A" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="615" y="498" font-size="10" fill="#1B2A4A">Agent response</text>
+
+  <!-- Legend -->
+  <circle cx="60" cy="590" r="5" fill="#2E7D4F"/>
+  <text x="72" y="594" font-size="10" fill="#1B2A4A">Concept query → KB</text>
+  <circle cx="240" cy="590" r="5" fill="#B8760F"/>
+  <text x="252" y="594" font-size="10" fill="#1B2A4A">Price query → Action Group</text>
+  <circle cx="470" cy="590" r="5" fill="#1B2A4A"/>
+  <text x="482" y="594" font-size="10" fill="#1B2A4A">User conversation</text>
+  <circle cx="650" cy="590" r="5" fill="#8A2A2A"/>
+  <text x="662" y="594" font-size="10" fill="#1B2A4A">Safety layer</text>
+</svg>

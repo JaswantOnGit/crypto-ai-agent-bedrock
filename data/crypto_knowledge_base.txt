@@ -1,0 +1,53 @@
+Introduction to Cryptocurrency
+Cryptocurrency is a type of digital or virtual currency that uses cryptography for security.
+Unlike traditional currencies, cryptocurrencies operate on decentralized networks and are not
+controlled by a central bank or government.
+
+How Blockchain Works
+Blockchain is the underlying technology of cryptocurrencies. It is a distributed ledger that
+records transactions across multiple computers. Each block contains a set of transactions,
+a timestamp, and a cryptographic link to the previous block, making the ledger tamper-evident
+and transparent to all participants.
+
+Popular Cryptocurrencies
+- Bitcoin (BTC): The first and most valuable cryptocurrency, designed as a peer-to-peer payment system.
+- Ethereum (ETH): A decentralized platform that enables smart contracts and decentralized applications (dApps).
+- Ripple (XRP): Focused on facilitating fast cross-border payments for financial institutions.
+- Litecoin (LTC): A peer-to-peer cryptocurrency inspired by Bitcoin, with faster transaction times.
+- Cardano (ADA): A blockchain platform aiming for scalability and sustainability through a research-driven approach.
+
+Crypto Wallets
+A crypto wallet stores the public and private keys needed to send, receive, and manage
+cryptocurrency. Wallets can be "hot" (connected to the internet, e.g. mobile or exchange
+wallets) or "cold" (offline, e.g. hardware wallets), with cold storage generally considered
+more secure for long-term holdings.
+
+Crypto Exchanges
+A cryptocurrency exchange is a platform where users can buy, sell, or trade cryptocurrencies
+for other digital currency or traditional fiat money. Centralized exchanges (CEXs) act as
+intermediaries and custodians, while decentralized exchanges (DEXs) allow peer-to-peer
+trading directly from users' wallets.
+
+Is Cryptocurrency Safe to Invest In?
+Cryptocurrency markets are highly volatile and carry significant risk, including price swings,
+regulatory uncertainty, and the potential for loss of funds through scams, exchange failures,
+or lost private keys. This assistant provides general educational information only and does
+not provide financial or investment advice.
+
+Frequently Asked Questions
+
+Q: What is the difference between a coin and a token?
+A: A coin operates on its own native blockchain (e.g. Bitcoin on the Bitcoin blockchain), while
+a token is built on top of an existing blockchain (e.g. an ERC-20 token on Ethereum).
+
+Q: What is a private key?
+A: A private key is a secret cryptographic code that proves ownership of a cryptocurrency
+wallet and authorizes outgoing transactions. It should never be shared with anyone.
+
+Q: What is DeFi?
+A: DeFi (Decentralized Finance) refers to financial services — such as lending, borrowing, and
+trading — built on blockchain networks without traditional intermediaries like banks.
+
+Q: Can cryptocurrency transactions be reversed?
+A: No. Most blockchain transactions are irreversible once confirmed, which is why verifying
+wallet addresses before sending funds is critical.
